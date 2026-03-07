@@ -91,6 +91,7 @@ PowerShell is a versatile tool that operates across various platforms (Windows, 
 - [Carbon](http://get-carbon.org/) - Carbon is a PowerShell module for automating the configuration of computers running Windows 7, 8, 2008, and 2012. 🚧
 - [PSCX](https://github.com/Pscx/Pscx) - PowerShell Community Extensions module with commands for administration, networking, and more. 🚧
 - [PSFramework](https://github.com/PowershellFrameworkCollective/psframework) - A module that provides tools for other modules and scripts. 🚀
+- [PowerSkills](https://github.com/aloth/PowerSkills) - Windows automation toolkit for AI agents - structured JSON skills for Outlook, Edge, desktop, and system. 🚀
 
 ## 🔍 Logging
 
