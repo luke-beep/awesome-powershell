@@ -146,6 +146,7 @@ PowerShell is a versatile tool that operates across various platforms (Windows, 
 
 - [Oh-My-Posh](https://github.com/jandedobbeleer/oh-my-posh) - A theme engine for any shell that uses PowerShell syntax to render fancy themes in your terminal. 🚀
 - [PoshColor](https://github.com/JustABearOz/PoshColor) - A PowerShell module that provides a set of cmdlets for working with colors. 🚧
+- [PoshPalette](https://github.com/livlign/posh-palette) - An interactive theme picker for PowerShell and Windows Terminal that previews looks live and applies them across the terminal, PSReadLine, $PSStyle, and oh-my-posh at once. 🚀
 - [Powerline](https://github.com/Jaykul/PowerLine) - PowerShell implementation of the Powerline statusline plugin. 🚧
 - [Starship](https://github.com/starship/starship) - The minimal, blazing-fast, and infinitely customizable prompt for any shell! 🚀
 
