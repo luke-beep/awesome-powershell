@@ -141,6 +141,7 @@ PowerShell is a versatile tool that operates across various platforms (Windows, 
 - [PowerSploit](https://github.com/PowerShellMafia/PowerSploit) - Post-exploitation framework. 🗑
 - [PowerShellEmpire](https://github.com/PowerShellEmpire/Empire) - Post-exploitation agent. 🗑
 - [PSReflect](https://github.com/mattifestation/PSReflect) - Easily define in-memory enums, structs, and Win32 functions in PowerShell. 🚧
+- [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) - Obfuscate, virtualize & protect your scripts against IP theft and reverse engineering. 🚧
 
 ## ⭐ Themes
 
