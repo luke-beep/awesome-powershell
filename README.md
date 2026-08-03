@@ -52,6 +52,7 @@ PowerShell is a versatile tool that operates across various platforms (Windows, 
 - [PowerShell Explained](https://powershellexplained.com) - The personal weblog of Kevin Marquette, a PowerShell enthusiast. 🛠️
 - [PowerShell Magazine](http://www.powershellmagazine.com/) - A remarkable resource for all things PowerShell. 🚀
 - [PowerShell.org](https://powershell.org/) - PowerShell.org is a collection of online resources for IT professionals and developers using PowerShell. 🚀
+- [Filip Konopik's PowerShell Blog](https://filipkonopik.com) - Practical PowerShell scripts and automation guides for sysadmins. 🚀
 
 ## 💾 Code snippets and package repositories
 
