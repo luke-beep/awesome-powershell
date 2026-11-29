@@ -141,6 +141,7 @@ PowerShell is a versatile tool that operates across various platforms (Windows, 
 - [PowerSploit](https://github.com/PowerShellMafia/PowerSploit) - Post-exploitation framework. 🗑
 - [PowerShellEmpire](https://github.com/PowerShellEmpire/Empire) - Post-exploitation agent. 🗑
 - [PSReflect](https://github.com/mattifestation/PSReflect) - Easily define in-memory enums, structs, and Win32 functions in PowerShell. 🚧
+- [Win11-Secret-Path-Leak-Scanner](https://github.com/smitht365247-web/Win11-Secret-Path-Leak-Scanner) - Offline Windows PowerShell 5.1 scanner that catches leaked API keys and hardcoded `C:\Users\...` paths before git push, with masked output and `-FailOnFindings` CI exit codes (MIT). 🚀
 
 ## ⭐ Themes
 
