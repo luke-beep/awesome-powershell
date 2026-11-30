@@ -78,6 +78,7 @@ PowerShell is a versatile tool that operates across various platforms (Windows, 
 - [zoxide](https://github.com/ajeetdsouza/zoxide) - A faster and cross-shell filesystem navigator written in Rust, offering an improved autojump experience. 🚀
 - [PSSlack](https://github.com/RamblingCookieMonster/PSSlack) - PowerShell module for simple Slack integration. 🚧
 - [Invoke-Parallel](https://github.com/RamblingCookieMonster/Invoke-Parallel) - Speed up PowerShell with simplified multithreading. 🚧
+- [PSGallery-Manager](https://github.com/2civics/PSGallery-Manager) - Windows WPF GUI for discovering, installing, updating, and publishing PowerShell Gallery scripts and modules with PowerShell 5.1 and 7.x support and DPAPI-encrypted API key storage. 🚀
 
 ## 💬 Communities
 
