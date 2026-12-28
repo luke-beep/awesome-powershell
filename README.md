@@ -120,6 +120,7 @@ PowerShell is a versatile tool that operates across various platforms (Windows, 
 
 ## 📚 UI
 
+- [BitBuddy](https://github.com/Amh-Falizi/BitBuddy) - Zero-dependency browser studio for designing pixel or ASCII terminal pets and exporting them to PowerShell, Bash, or Zsh.
 - [Graphical](https://github.com/PrateekKumarSingh/graphical) - A module that lets you plot graphs in the PowerShell console. 🚧
 - [GraphicalTools](https://github.com/PowerShell/GraphicalTools) - Modules that mix PowerShell and GUIs/CUIs! - built on Avalonia and gui.cs. 🚀
 - [PS-Menu](https://github.com/chrisseroka/ps-menu) - A PowerShell module for creating dynamic menus in the console. 🚧
